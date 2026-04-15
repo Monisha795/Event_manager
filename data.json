@@ -1,0 +1,24 @@
+{
+    "events": [
+        {
+            "name": "wedding",
+            "type": "wedding",
+            "date": "2026-04-15",
+            "budget": 100000,
+            "guestCount": 50,
+            "venue": "banglore",
+            "description": "...",
+            "id": "50ac1aec-9ac9-4761-b667-6baaad591262"
+        }
+    ],
+    "tasks": [],
+    "budgetActuals": {
+        "50ac1aec-9ac9-4761-b667-6baaad591262": {
+            "Venue & Catering": 10000.01,
+            "Decor & Theme": 0.04
+        }
+    },
+    "settings": {
+        "theme": "dark"
+    }
+}
